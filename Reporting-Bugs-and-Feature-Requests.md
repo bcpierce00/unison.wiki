@@ -75,13 +75,13 @@ Unlike the issue tracker, mailinglist help requests could be for older versions,
 
 The Github issue tracker has open tickets for bugs, and for enhancement requests.   If you can clearly articulate that the current version of unison is behaving incorrectly, you are welcome to file a bug report.  Bug reports must include the version information described in the previous section.
 
-Note that bugs must be against a recent version, often the most recent version.  Even if you report a bug against 2.51.5 in 2022-04, you will be asked to update and retest.
+Note that bugs must be against a recent version, often the very most recent version.  Probably, a version that was current in the last two weeks is ok, but if anyone thinks your problem might have been fixed in that later version -- it won't be!  In all seriousness: test with the latest release before using the issue tracker.
 
 The language should be along the lines of "unison does this wrong.  I did X and should have gotten Y but Z happened".  If you are about to write "I don't understand how to do X" or "If I did Y would it work", that is a clue that your message belongs on the users list and is not a bug report.   The bug tracker is not a forum, and questions in the bug tracker will be summarily closed.  The bug tracker is also not a consulting service.
 
-Log data must be provided as undamaged text (specifically without incorrect line wrapping) not an image of text.  This is for accessibility, and to enable those reading to choose font size and to be able to search.  Images of the GUI are acceptable when the bug concerns how the GUI displays things.
+Log data must be provided as undamaged text (specifically without incorrect line wrapping), and definitely not an image of text.  This is for accessibility, and to enable those reading to choose font size and to be able to search.  Images of the GUI are acceptable when the bug concerns how the GUI displays things, but everything other than illustrating incorrect GUI behavior must be text.
 
-Your issue, if not closed, will probably get labels with the maintainer's assessment of importance, difficulty, etc.  Do not worry about these decisions; bugs get fixed when someone submits a quality PR, and there is no team working on your high-priority bug.
+Your issue, if not closed, will probably get labels with the maintainer's assessment of importance, difficulty, etc.  Do not worry about these decisions; bugs get fixed when someone submits a quality PR, and there is no team working on the bug that you think is high priority and the maintainers labeled as low.
 
 ## Feature requests
 
