@@ -29,3 +29,4 @@ Features are somewhat organized, and many are just links to closed enhancement t
 These are issues that belong on unison-hackers rather than the tracker (following the rule that only fully-thought-out enhancement requests belong in the tracker).
 
   - [Store backups only on server](https://github.com/bcpierce00/unison/issues/268)
+  - [Support hooks for file changed, to allow reimplementing Ansible](https://github.com/bcpierce00/unison/issues/1039)
