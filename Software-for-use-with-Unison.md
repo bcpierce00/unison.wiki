@@ -11,6 +11,10 @@ Listing here is not a recommendation as links are simply added when someone beco
 
 [Gunison](https://github.com/vfaronov/gunison) is an alternative GUI.  It is implemented in Go, uses GTK3, and wraps the command-line unison with expect.
 
+## EUIs (emacs user interfaces)
+
+[unison-sync-mode](https://github.com/jsigman/unison-sync-mode) is "an Emacs package that integrates Unison file synchronization into your Emacs workflow."
+
 ## Web Interfaces
 
 [unicloud](https://github.com/agarbato/unicloud) is a web interface to unison.
