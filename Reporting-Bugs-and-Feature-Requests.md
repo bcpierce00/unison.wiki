@@ -34,6 +34,8 @@ This guidance to update applies even if your operating system provides an older 
 
 As of 2024-08, bugs are only accepted when manifested with unison built with ocaml 4.x, preferably 4.14.1.  ocaml 5 seems to have unresolved trouble, and there is no one contributing to the unison project who wants to debug in a unison 5 environment.
 
+See https://github.com/ocaml/ocaml/pull/13394 for background on why ocaml 5 seems not ready for production use.
+
 (Note that your environment having ocaml 5, or you not having taken the time to learn to build with 4.x, is not a good reason to deviate from this rule.)
 
 # Try to debug the problem yourself
