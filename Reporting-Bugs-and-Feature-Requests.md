@@ -30,6 +30,12 @@ The unison project does not provide support for old versions.  As of 2023-10, on
 
 This guidance to update applies even if your operating system provides an older version.  The group of people contributing to unison maintenance is not responsible for how packaging systems (including GNU/Linux distributions) update unison, even though some of them help with some systems.   Please address issues such as "FooOS 42 has unison 2.48" to FooOS.
 
+# Reproduce your problem with ocaml 4.x
+
+As of 2024-08, bugs are only accepted when manifested with unison built with ocaml 4.x, preferably 4.14.1.  ocaml 5 seems to have unresolved trouble, and there is no one contributing to the unison project who wants to debug in a unison 5 environment.
+
+(Note that your environment having ocaml 5, or you not having taken the time to learn to build with 4.x, is not a good reason to deviate from this rule.)
+
 # Try to debug the problem yourself
 
 ## Look at the Unison documentation
