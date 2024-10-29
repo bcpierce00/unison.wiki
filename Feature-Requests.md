@@ -16,6 +16,10 @@ Features are somewhat organized, and many are just links to closed enhancement t
   - [Tweak GUI tooltip strategy](https://github.com/bcpierce00/unison/issues/169)
   - [Renaming of roots](https://github.com/bcpierce00/unison/issues/1023)
 
+# Synchronization Control
+
+  - [jail/chroot](https://github.com/bcpierce00/unison/issues/978)
+
 # Networking
 
   - [Be able to use websockets instead of ssh](https://github.com/bcpierce00/unison/issues/1059)
