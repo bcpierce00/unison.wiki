@@ -5,7 +5,7 @@ Listing here is not a recommendation as links are simply added when someone beco
 
 ## fsmonitor implementations
 
-   - https://github.com/autozimu/unison-fsmonitor
+   - https://github.com/autozimu/unison-fsmonitor (rust, for macOS, Linux, Windows)
 
 ## GUIs
 
