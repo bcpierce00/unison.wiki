@@ -14,6 +14,10 @@
  * [Software for use with Unison](https://github.com/bcpierce00/unison/wiki/Software-for-use-with-Unison)
  * [Extra Feature Requests](https://github.com/bcpierce00/unison/wiki/Feature-Requests)
 
+## Notes about Frequent Questions
+
+ * [Memory Usage](https://github.com/bcpierce00/unison/wiki/Memory-Usage)
+
 # Historical Documentation
  
  * [2.52 Migration Guide](https://github.com/bcpierce00/unison/wiki/2.52-Migration-Guide)
