@@ -7,6 +7,7 @@ Features are somewhat organized, and many are just links to closed enhancement t
 # Increased Granularity
 
   - [Allow excluding all subdirectories, leaving only files in the root](https://github.com/bcpierce00/unison/issues/981)                                                                                                                                   
+  - [Allow syncing individual files, perhaps with non-matching names](https://github.com/bcpierce00/unison/issues/1116)
 
 # User niceties
 
