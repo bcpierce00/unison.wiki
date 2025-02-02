@@ -22,7 +22,13 @@ If you are running an old version of Unison because you choose to run an LTS rel
 
 ## Understand the purpose of the github issue tracker
 
-The issue tracker is for bug reports and (limited) enhancement requests. Specifically, this means that questions and requests for help are not appropriate as issues; those should be directed to unison-users (or unison-hackers if the discussion requires reading the source code).  Questions in the issue tracker will be summarily closed without answers.
+The issue tracker is for bug reports and (limited) enhancement requests.  Specifically, this means that questions and requests for help are not appropriate as issues; those should be directed to unison-users (or unison-hackers if the discussion requires reading the source code).
+
+A significant reason for the issue tracker limitation is that structurally, the issue tracker places a responsibility on a small number of people to address the opened issues.   Strictly speaking, they could ignore them, but then the number of open issues would grow and the issue tracker would not be useful for its intended purpose.  The mailinglist, in contrast, is a shared community.  Additionally, discussions there do not need to be closed.
+
+Someone preferring to use the issue tracker rather than email is not a good reason to use the issue tracker (for things that this page defines as not appropriate).
+
+Questions in the issue tracker may be treated as abuse and summarily closed (without answers).
 
 # Upgrade to a supported version.
 
@@ -71,7 +77,7 @@ Please include the version of Unison you are using (`unison -version)`, the ocam
 
 # Asking for help and the issue tracker
 
-If after following the steps above, you are still having a problem, you can ask for help on the mailinglist.  If you can articulate that Unison is behaving incorrectly, you can file a bug in the issue tracker.   And, if you find that Unison is meeting its specification, but that different behavior would be useful to you -- and likely to others -- you can file an enhancement request.
+If after following the steps above, you are still having a problem, you can ask for help on the mailinglist.  If you can articulate that Unison is behaving incorrectly, you can file a bug in the issue tracker.   And, if you find that Unison is meeting its specification, but that different behavior would be useful to you -- and likely to others -- you can file an enhancement request, but only if you can provide a full discussion of the issue.
 
 ## Ask for help on the mailinglist
 
@@ -95,4 +101,4 @@ Your issue, if not closed, will probably get labels with the maintainer's assess
 
 Please understand that there are not a lot of people spending a lot of time maintaining unison, and that therefore requests for non-trivial features that would be useful to a tiny number of people are not necessarily a good tradeoff of the usefulness of the request vs the cognitive load of open tickets.  Therefore, such speculative feature tickets may be closed.   That said, well-articulated feature requests that are likely of interest to at least some others are welcome.
 
-Please phrase feature requests as "Add ability to do X" or something along those lines.  Explain precisely what the new behavior is.  Discuss alternative approaches and why the proposed behavior is correct.   If you are unclear on what is desired, pick one of the mailinglists to discuss and crystallize first.
+Please phrase feature requests as "Add ability to do X" or something along those lines.  Explain precisely what the new behavior is.  List alternative approaches and why the proposed behavior is correct.   If you are unclear on what is desired, pick one of the mailinglists to discuss and crystallize first.   Overall, your feature request should arise from a solid understanding of how unison is supposed to work, and an appreciation for what is in scope vs what is not.
