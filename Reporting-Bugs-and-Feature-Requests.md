@@ -50,6 +50,8 @@ See https://github.com/ocaml/ocaml/pull/13394 for background on why ocaml 5 seem
 
 First, look in the [manual](https://github.com/bcpierce00/unison/tree/documentation), and the FAQ section of the old website at https://alliance.seas.upenn.edu/~bcpierce/wiki/index.php.  Lots of questions are answered there.
 
+Then, read the entire Wiki.
+
 ## Turn on debugging
 
 Next, try running Unison with the "-debug all" command line option. This will cause Unison to generate a detailed trace of what it's doing, which may help pinpoint where the problem is occurring.
