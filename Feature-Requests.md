@@ -25,6 +25,10 @@ Features are somewhat organized, and many are just links to closed enhancement t
 
   - [Be able to use websockets instead of ssh](https://github.com/bcpierce00/unison/issues/1059)
 
+# CI niceties
+
+  - Create artifact tarball with top-level directory `unison-$(git describe-all)`
+
 # Non-portable efficiency improvements
 
   - [Use NTFS's USN for change detection](https://github.com/bcpierce00/unison/issues/209)
