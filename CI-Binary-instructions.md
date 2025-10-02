@@ -24,7 +24,7 @@ As an example, the file `unison-2.53.3-ubuntu-x86_64-static.tar.gz` contains
 
 ## macOS
 
-There are two builds.  One builds traditional UNIX tools, and one builds a Mac app.  Both are currently built on 10.15, and also seem targetted at 10.15.
+There are builds for arm64 and x86-64.   Generally, each is built on the oldest macOS that github supports (for non-paid accounts).
 
 After unpacking the tarball, there is a file "unison" which is the text UI.  After chmod'ing it to be executable, it can just be run from the command line.
 There is also "unison-gtk", which must also be chmod'd to be executable.  It depends on ``/usr/local/opt/gtk+/lib/libgtk-quartz-2.0.0.dylib
