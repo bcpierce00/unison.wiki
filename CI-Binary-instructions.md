@@ -4,7 +4,7 @@ Before reading this page, see also https://github.com/bcpierce00/unison/wiki/Dow
 
 Before reporting an issue about the CI binaries or anything, please thoroughly read and understand https://github.com/bcpierce00/unison/wiki/Reporting-Bugs-and-Feature-Requests
 
-Each CI build has been done on a particular operating system version.  There is no expectation that a build will run on a previous version, and even running on a later version depends on that operating system's compatibility support.  Note that "Linux" is not an operating system, and that at present CI artifacts are produced for Ubuntu, because that's what github provides.
+Each CI build has been done on a particular operating system version.  Except for macOS, there is no expectation that a build will run on a previous version, and even running on a later version depends on that operating system's compatibility support.  Note that "Linux" is not an operating system, and that at present CI artifacts are produced for Ubuntu, because that's what github provides.
 
 ## GNU/Linux
 
@@ -24,20 +24,13 @@ As an example, the file `unison-2.53.3-ubuntu-x86_64-static.tar.gz` contains
 
 ## macOS
 
-There are builds for arm64 and x86-64.   Generally, each is built on the oldest macOS that github supports (for non-paid accounts).
+There are builds for arm64 and x86-64.   Generally, each is built on the oldest macOS that github supports (for non-paid accounts), with the toolchain configured to support the oldest feasible/reasonable macOS version, currently 10.13.   Each CPU type has two artifacts, "unison" and "Unison", the normal Unix program and the mac App, respectively.
 
-After unpacking the tarball, there is a file "unison" which is the text UI.  After chmod'ing it to be executable, it can just be run from the command line.
+After unpacking the normal Unix tarball, there is a file "unison" which is the text UI.  After chmod'ing it to be executable, it can just be run from the command line.
 There is also "unison-gtk", which must also be chmod'd to be executable.  It depends on ``/usr/local/opt/gtk+/lib/libgtk-quartz-2.0.0.dylib
-``, which is presuming the presence of some particular but currently unknown packaging system.   The wisdom of command-line programs with minimal dependencies is evident :-)
+``, which is presuming the presence of some particular but currently unknown packaging system.  The wisdom of command-line programs with minimal dependencies is evident :-)   (There is perhaps some verification/approval step necessary.)    Place the binaries in a directory which is in your PATH.
 
-There is also an artifact for "Unison.App".  It is inside a `.app.tar.gz`.  Before running it one must do ``xattr -cr /Applications/Unison.app``; otherwise, an unhelpful error message about a damaged app is produced.
-
-### Steps to use the binaries
-1. Download the macOS build
-2. Extract the bin directory
-3. Right click on the `unison` binary and select open
-4. Confirm that you are okay with running the binary even thought it isn't verified
-5. I then had to open a terminal and move the binaries to `/usr/local/bin` so that when running unison over ssh from another host it would find the binaries.
+In "Unison.App", there is `.app.tar.gz`.  After unpacking one must do ``xattr -cr /Applications/Unison.app``; otherwise, an unhelpful error message about a damaged app is produced.
 
 ## Windows
 
