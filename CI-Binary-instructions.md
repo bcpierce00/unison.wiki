@@ -1,6 +1,6 @@
 # Installing binaries built by the CI process
 
-Before reading this page, see also https://github.com/bcpierce00/unison/wiki/Downloading-Unison
+Before reading this page, see also https://github.com/bcpierce00/unison/wiki/Obtaining-Unison-Sources-and-Binaries
 
 Before reporting an issue about the CI binaries or anything, please thoroughly read and understand https://github.com/bcpierce00/unison/wiki/Reporting-Bugs-and-Feature-Requests
 
