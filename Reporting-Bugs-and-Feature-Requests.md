@@ -40,13 +40,11 @@ The unison project does not provide support for old versions.  As of 2024-11, on
 
 This guidance to update applies even if your operating system provides an older version.  The group of people contributing to unison maintenance is not responsible for how packaging systems (including GNU/Linux distributions) update unison, even though some of them help with some systems.   Please address issues such as "FooOS 42 has unison 2.52.x" to FooOS.
 
-# Reproduce your problem with ocaml 4.x
+# Try to reproduce your problem with ocaml 4.14
 
-As of 2024-08, bugs are only accepted when manifested with unison built with ocaml 4.x, preferably 4.14.1.  ocaml 5 seems to have unresolved trouble, and there is no one contributing to the unison project who wants to debug in a unison 5 environment.
+As of 2025-10, ocaml 5.3 appears to viewed by ocaml as ready for use.  Older versions of 5 were marked with a caution; bugs are not accepted with ocmal 5 before 5.4.0.  Unison asks that you reproduce problems with 4.14.  The requirement is to try to reproduce with 4.14, and this can be simply  a bug report with 4.14, if it can be reproduced, or a statement that the bug doesn't appear with 4.14 and is present with 5.4.0 (or later).
 
-See https://github.com/ocaml/ocaml/pull/13394 for background on why ocaml 5 seems not ready for production use.
-
-(Note that your environment having ocaml 5, or you not having taken the time to learn to build with 4.x, is not a good reason to deviate from this rule.)
+(Note that your environment having only ocaml 5, or you not having taken the time to learn to build with 4.x, is not a good reason to deviate from this rule.)
 
 # Try to debug the problem yourself
 
