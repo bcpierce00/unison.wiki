@@ -20,6 +20,10 @@ Generally, problems are fixed on the git master branch, and from time to time a 
 
 If you are running an old version of Unison because you choose to run an LTS release, because someone else controls the computer on which it is running, or because your packaging system or operating system has an old version, that is something to be addressed with those parties, not with the Unison project.
 
+## Unison is only concerned with operation on maintained operating systems
+
+Unison not building or working correctly on unmaintained systems is not necessarily a bug in Unison.  (It might be a clue that leads to finding a bug.)  Bugs are only accepted for maintained systems.  Even for maintained systems, if they are unreasonably old (e.g. more than 10 years since first release of an LTS), issues may be not only marked wontfix but closed.  If you have a problem on an unmaintained system, please try to reproduce it on a newer system.  PRs, on the other hand, are accepted even if they are for unmaintained systems, as long as they have little to no adverse impacts.
+
 ## Understand the purpose of the github issue tracker
 
 The issue tracker is for bug reports and (limited) enhancement requests.  Specifically, this means that questions and requests for help are not appropriate as issues; those should be directed to unison-users (or unison-hackers if the discussion requires reading the source code).
