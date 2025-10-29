@@ -16,6 +16,7 @@ Features are somewhat organized, and many are just links to closed enhancement t
   - [Enable directory renaming within a root](https://github.com/bcpierce00/unison/issues/477)
   - [Tweak GUI tooltip strategy](https://github.com/bcpierce00/unison/issues/169)
   - [Renaming of roots](https://github.com/bcpierce00/unison/issues/1023) [python code for fingerprints](https://github.com/bcpierce00/unison/issues/1056)
+  - [Add ability to use environment variables in profile files](https://github.com/bcpierce00/unison/issues/1161)
 
 # Synchronization Control
 
