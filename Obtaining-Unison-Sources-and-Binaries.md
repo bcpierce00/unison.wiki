@@ -40,6 +40,7 @@ Packaging system binaries are maintained by packaging systems, not the Unison pr
  - most GNU/Linux distributions: Present as unison.
  - FreeBSD ports: Present as net/unison
  - OpenBSD ports: Present as unison.
+ - [Conda](https://github.com/conda-forge/unison-feedstock)
  - Flatpak: Present as [unison](https://flathub.org/apps/io.github.bcpierce00.unison).
  - Homebrew (macOS only): Present as unison.
  - Macports (macOS only): Perhaps TUI only.
