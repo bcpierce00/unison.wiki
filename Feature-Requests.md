@@ -15,7 +15,8 @@ Features are somewhat organized, and many are just links to closed enhancement t
   - [Show progress in GUI when using external rsync](https://github.com/bcpierce00/unison/issues/549)
   - [Enable directory renaming within a root](https://github.com/bcpierce00/unison/issues/477)
   - [Tweak GUI tooltip strategy](https://github.com/bcpierce00/unison/issues/169)
-  - [Renaming of roots](https://github.com/bcpierce00/unison/issues/1023) [python code for fingerprints](https://github.com/bcpierce00/unison/issues/1056)
+  - [Renaming of roots](https://github.com/bcpierce00/unison/issues/1023)
+  - [python code for fingerprints](https://github.com/bcpierce00/unison/issues/1056)
   - [Add ability to use environment variables in profile files](https://github.com/bcpierce00/unison/issues/1161)
 
 # Synchronization Control
@@ -33,6 +34,10 @@ Features are somewhat organized, and many are just links to closed enhancement t
 # Non-portable efficiency improvements
 
   - [Use NTFS's USN for change detection](https://github.com/bcpierce00/unison/issues/209)
+
+# OS integration
+
+  - add facility to prevent sleep/hibernation when unison is running
 
 # Things that might be valid and might be fixed already
 
