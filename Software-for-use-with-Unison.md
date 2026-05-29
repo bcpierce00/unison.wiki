@@ -9,8 +9,6 @@ Listing here is not a recommendation as links are simply added when someone beco
 
 ## GUIs
 
-[Gunison](https://github.com/vfaronov/gunison) is an alternative GUI.  It is implemented in Go, uses GTK3, and wraps the command-line unison with expect.  [EXPIRES 2025-10-23]
-
 ## EUIs (emacs user interfaces)
 
 [unison-sync-mode](https://github.com/jsigman/unison-sync-mode) is "an Emacs package that integrates Unison file synchronization into your Emacs workflow."
