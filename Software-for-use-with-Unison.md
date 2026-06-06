@@ -5,16 +5,16 @@ Listing here is not a recommendation as links are simply added when someone beco
 
 ## fsmonitor implementations
 
-   - https://github.com/autozimu/unison-fsmonitor (rust, for macOS, Linux, Windows)
+  - https://github.com/autozimu/unison-fsmonitor (rust, for macOS, Linux, Windows)
 
 ## GUIs
 
-   - [unison-ui-mac](https://github.com/bcourbage/unison-ui-mac) is a macOS native GUI (macOS 15+, Apple Silicon only)
+  - [unison-ui-mac](https://github.com/bcourbage/unison-ui-mac) is a macOS native GUI (macOS 15+, Apple Silicon only)
 
 ## EUIs (emacs user interfaces)
 
-[unison-sync-mode](https://github.com/jsigman/unison-sync-mode) is "an Emacs package that integrates Unison file synchronization into your Emacs workflow."
+  - [unison-sync-mode](https://github.com/jsigman/unison-sync-mode) is "an Emacs package that integrates Unison file synchronization into your Emacs workflow."
 
 ## Web Interfaces
 
-[unicloud](https://github.com/agarbato/unicloud) is a web interface to unison.
+  - [unicloud](https://github.com/agarbato/unicloud) is a web interface to unison.
