@@ -9,6 +9,8 @@ Listing here is not a recommendation as links are simply added when someone beco
 
 ## GUIs
 
+   - [unison-ui-mac](https://github.com/bcourbage/unison-ui-mac) is a macOS native GUI (macOS 15+, Apple Silicon only)
+
 ## EUIs (emacs user interfaces)
 
 [unison-sync-mode](https://github.com/jsigman/unison-sync-mode) is "an Emacs package that integrates Unison file synchronization into your Emacs workflow."
