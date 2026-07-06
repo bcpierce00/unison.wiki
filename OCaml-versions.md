@@ -1,20 +1,14 @@
 # Introduction
 
-Before version 2.52.0, unison's wire protocol depended on the ocaml version.   In 2.52.0 there is a new wire protocol, used if both sides are 2.52.0 or later, that protocol does not depend on the ocaml version.  Thus, there is no need to use unison with matching ocaml versions.
+This page collects information related to ocaml versions for use with unison.
 
-# Interoperability Table
+# Historical note about ocaml version compatibility
 
-This section collects information about unison interoperability when built with differing ocaml versions, when using the 2.51 wire protocol.   When 2.52.0 is released, users should upgrade and this information should become irrelevant.
+In the distant past, unison's wire protocol depended on the ocaml version, and this page collected compatibility information.  Unison 2.52.0 and higher have a new wire protocol that does not depend on the ocaml version.  As of Unison 2.54.0, the old wire protocol is no longer supported.  Thus, ocaml compatibility information has been removed.
 
-|old|new|sync-unchanged|sync|archive
-| :- | :- | :- | :- | :- |
-|4.09|4.11|ok|FAIL| ok? |
-|4.08|4.11|ok|FAIL| ? |
-|4.08|4.09|ok|ok| | ? |
+# Surveys about versions in use.
 
-# Surveys
-
-This section contains data from surveying the Unison user community about ocaml versions in use.  Generally, these are done in order to understand the consequences of desupporting old ocaml versions.  Note that this different that "avoiding desupporting a version that anyone is using".
+This section contains data from surveying the Unison user community about ocaml versions in use.  Generally, these are done in order to understand the consequences of desupporting old ocaml versions.  Note that this is not "Unison will not desupport a version that anyone is using".
 
 ## On the nature of LTS
 
@@ -34,5 +28,4 @@ Running an LTS system is a choice to use old software that receives important fi
 4.02    1
 ```
 
-The rough conclusion, between the difficulty of supporting old versions and the bulk of the usage, was that moving 4.08 as a minimum version is a reasonable next step.  Thus 2.53.0 will require ocaml 4.08 or greater.
-
+The rough conclusion, between the difficulty of supporting old versions and the bulk of the usage, was that moving to 4.08 as a minimum version is a reasonable next step.  Thus 2.53.0 will require ocaml 4.08 or greater.
