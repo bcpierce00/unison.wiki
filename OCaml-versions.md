@@ -6,7 +6,7 @@ This page collects information related to ocaml versions for use with unison.
 
 In the distant past, unison's wire protocol depended on the ocaml version, and this page collected compatibility information.  Unison 2.52.0 and higher have a new wire protocol that does not depend on the ocaml version.  As of Unison 2.54.0, the old wire protocol is no longer supported.  Thus, ocaml compatibility information has been removed.
 
-# Surveys about versions in use.
+# Surveys about versions in use
 
 This section contains data from surveying the Unison user community about ocaml versions in use.  Generally, these are done in order to understand the consequences of desupporting old ocaml versions.  Note that this is not "Unison will not desupport a version that anyone is using".
 
